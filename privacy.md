@@ -5,7 +5,7 @@ title: ZenFlow Privacy Policy / プライバシーポリシー
 
 # ZenFlow プライバシーポリシー / Privacy Policy
 
-最終更新日 / Last updated: 2026-12-08
+最終更新日 / Last updated: 2026-12-19
 
 [English below](#english)
 
@@ -62,7 +62,7 @@ ZenFlow は13歳未満の子どもを対象としていません（お住まい�
 このポリシーを変更した場合は、このページを更新し、上の日付を改めます。
 
 ### 運営者・連絡先
-Kajicov（個人開発者）
+Robust Yoga（個人開発者が運営）
 お問い合わせ：[お問い合わせフォーム](https://forms.gle/ZunucK2ZJtHLiYFx7)（[サポートページ](support.md) からも開けます）
 
 ---
@@ -120,5 +120,5 @@ ZenFlow is not directed at children under 13 (or a higher age where your country
 If this policy changes, this page will be updated and the date at the top will be revised.
 
 ### Operator and contact
-Kajicov (individual developer)
+Robust Yoga (run by an individual developer)
 Contact: [contact form](https://forms.gle/ZunucK2ZJtHLiYFx7) (also linked from the [Support page](support.md))
