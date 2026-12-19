@@ -46,6 +46,14 @@ ZenFlow は iPhone と Apple Watch 向けのアプリです。
 ### ご利用にあたって
 ZenFlow はセルフケアのためのウェルネスアプリで、医療機器ではありません。体調に不安があるときは、医師などの専門家に相談してください。
 
+### 参考文献
+1. Goyal M, et al. [Meditation programs for psychological stress and well-being: a systematic review and meta-analysis.](https://pubmed.ncbi.nlm.nih.gov/24395196/) JAMA Intern Med. 2014;174(3):357–368.
+2. Khoury B, et al. [Mindfulness-based stress reduction for healthy individuals: a meta-analysis.](https://pubmed.ncbi.nlm.nih.gov/25818837/) J Psychosom Res. 2015;78(6):519–528.
+3. Rusch HL, et al. [The effect of mindfulness meditation on sleep quality: a systematic review and meta-analysis of randomized controlled trials.](https://pubmed.ncbi.nlm.nih.gov/30575050/) Ann N Y Acad Sci. 2019;1445(1):5–16.
+4. Farias M, et al. [Adverse events in meditation practices and meditation-based therapies: a systematic review.](https://pubmed.ncbi.nlm.nih.gov/32820538/) Acta Psychiatr Scand. 2020;142(5):374–393.
+5. Feruglio S, et al. [The impact of mindfulness meditation on the wandering mind: a systematic review.](https://pubmed.ncbi.nlm.nih.gov/34560133/) Neurosci Biobehav Rev. 2021;131:313–330.
+6. Zainal NH, Newman MG. [Mindfulness enhances cognitive functioning: a meta-analysis of 111 randomized controlled trials.](https://pubmed.ncbi.nlm.nih.gov/37578065/) Health Psychol Rev. 2024;18(2):369–395.
+
 [プライバシーポリシー](privacy.md)
 
 ---
@@ -88,5 +96,13 @@ ZenFlow is made for iPhone and Apple Watch.
 
 ### Before you use ZenFlow
 ZenFlow is a wellness app for self-care, not a medical device. If you have concerns about your health, please talk to a doctor or another qualified professional.
+
+### References
+1. Goyal M, et al. [Meditation programs for psychological stress and well-being: a systematic review and meta-analysis.](https://pubmed.ncbi.nlm.nih.gov/24395196/) JAMA Intern Med. 2014;174(3):357–368.
+2. Khoury B, et al. [Mindfulness-based stress reduction for healthy individuals: a meta-analysis.](https://pubmed.ncbi.nlm.nih.gov/25818837/) J Psychosom Res. 2015;78(6):519–528.
+3. Rusch HL, et al. [The effect of mindfulness meditation on sleep quality: a systematic review and meta-analysis of randomized controlled trials.](https://pubmed.ncbi.nlm.nih.gov/30575050/) Ann N Y Acad Sci. 2019;1445(1):5–16.
+4. Farias M, et al. [Adverse events in meditation practices and meditation-based therapies: a systematic review.](https://pubmed.ncbi.nlm.nih.gov/32820538/) Acta Psychiatr Scand. 2020;142(5):374–393.
+5. Feruglio S, et al. [The impact of mindfulness meditation on the wandering mind: a systematic review.](https://pubmed.ncbi.nlm.nih.gov/34560133/) Neurosci Biobehav Rev. 2021;131:313–330.
+6. Zainal NH, Newman MG. [Mindfulness enhances cognitive functioning: a meta-analysis of 111 randomized controlled trials.](https://pubmed.ncbi.nlm.nih.gov/37578065/) Health Psychol Rev. 2024;18(2):369–395.
 
 [Privacy Policy](privacy.md)
