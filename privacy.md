@@ -48,7 +48,7 @@ title: ZenFlow Privacy Policy / プライバシーポリシー
 - ヘルスケア、マイク、モーションへのアクセスは、iPhone や Apple Watch の「設定」からいつでも取り消せます。
 
 ### 医療に関する注意
-ZenFlow はセルフケアのためのウェルネスアプリで、医療機器ではありません。スコアや状態の表示は、センサーの値から計算した目安です。病気の診断、治療、予防を目的としたものではありません。
+ZenFlow はセルフケアのためのウェルネスアプリで、医療機器ではありません。スコアや心拍などの表示は、センサーの値から計算した目安です。病気の診断、治療、予防を目的としたものではありません。
 
 ### あなたの権利（EU/EEA・英国にお住まいの方を含む）
 - アプリが端末内で扱うデータについて、開発者が保有しているものはありません。そのため、開発者側で開示、訂正、削除できるものはありません。端末内のデータは、上記の方法であなた自身がいつでも削除できます。
@@ -63,7 +63,7 @@ ZenFlow は13歳未満の子どもを対象としていません（お住まい�
 
 ### 運営者・連絡先
 Kajicov（個人開発者）
-お問い合わせ：[サポートページ](support.md) のフォームから（準備中）
+お問い合わせ：[お問い合わせフォーム](https://forms.gle/ZunucK2ZJtHLiYFx7)（[サポートページ](support.md) からも開けます）
 
 ---
 
@@ -106,7 +106,7 @@ Through standard iOS behaviour, data in the app may be included in iCloud or com
 - You can revoke Health, microphone and motion access at any time in the Settings app on your iPhone or Apple Watch.
 
 ### Medical notice
-ZenFlow is a wellness app for self-care, not a medical device. Scores and state displays are estimates calculated from sensor data. They are not intended to diagnose, treat or prevent any disease or condition.
+ZenFlow is a wellness app for self-care, not a medical device. Scores and heart-rate displays are estimates calculated from sensor data. They are not intended to diagnose, treat or prevent any disease or condition.
 
 ### Your rights (including users in the EU/EEA and UK)
 - The developer holds none of the data the app processes on your devices, so there is nothing on the developer's side to access, correct or delete. You can delete on-device data yourself at any time as described above.
@@ -121,4 +121,4 @@ If this policy changes, this page will be updated and the date at the top will b
 
 ### Operator and contact
 Kajicov (individual developer)
-Contact: via the form on the [Support page](support.md) (coming soon)
+Contact: [contact form](https://forms.gle/ZunucK2ZJtHLiYFx7) (also linked from the [Support page](support.md))

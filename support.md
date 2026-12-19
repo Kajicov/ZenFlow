@@ -10,7 +10,7 @@ title: ZenFlow Support / サポート
 ## 日本語
 
 ### お問い合わせ
-不具合のご報告やご要望は、お問い合わせフォーム（準備中。公開までしばらくお待ちください） からお送りください。返信には数日いただくことがあります。不具合のご報告では、次の情報があると助かります。
+不具合のご報告やご要望は、[お問い合わせフォーム](https://forms.gle/ZunucK2ZJtHLiYFx7) からお送りください。返信には数日いただくことがあります。不具合のご報告では、次の情報があると助かります。
 - iPhone と Apple Watch の機種、iOS と watchOS のバージョン
 - ZenFlow のバージョン
 - 何をしたときに、何が起きたか
@@ -53,7 +53,7 @@ ZenFlow はセルフケアのためのウェルネスアプリで、医療機器
 ## English
 
 ### Contact
-For bug reports or feature requests, please use the contact form (coming soon). Replies may take a few days. Bug reports are easier to act on if they include:
+For bug reports or feature requests, please use the [contact form](https://forms.gle/ZunucK2ZJtHLiYFx7). Replies may take a few days. Bug reports are easier to act on if they include:
 - Your iPhone and Apple Watch models, and your iOS and watchOS versions
 - Your ZenFlow version
 - What you did and what happened
