@@ -1,9 +1,9 @@
 ---
-title: ZenFlow Support / サポート
+title: Citanoa Support / サポート
 ---
 
 
-# ZenFlow サポート / Support
+# Citanoa サポート / Support
 
 [English below](#english)
 
@@ -12,7 +12,7 @@ title: ZenFlow Support / サポート
 ### お問い合わせ
 不具合のご報告やご要望は、[お問い合わせフォーム](https://forms.gle/ZunucK2ZJtHLiYFx7) からお送りください。返信には数日いただくことがあります。不具合のご報告では、次の情報があると助かります。
 - iPhone と Apple Watch の機種、iOS と watchOS のバージョン
-- ZenFlow のバージョン
+- Citanoa のバージョン
 - 何をしたときに、何が起きたか
 
 心拍数などの健康データは送らないでください。
@@ -20,7 +20,7 @@ title: ZenFlow Support / サポート
 ### よくある質問
 
 **心拍が表示されない**
-iPhone の「設定」→「ヘルスケア」→「データアクセスとデバイス」→「ZenFlow」で、心拍数の読み取りが許可されているか確認してください。Apple Watch が手首にしっかり装着されているかもご確認ください。心拍は Apple Watch でセッションを行ったときに使われます。
+iPhone の「設定」→「ヘルスケア」→「データアクセスとデバイス」→「Citanoa」で、心拍数の読み取りが許可されているか確認してください。Apple Watch が手首にしっかり装着されているかもご確認ください。心拍は Apple Watch でセッションを行ったときに使われます。
 
 **スコアは何を表していますか？**
 セッション中の体の静けさ、周囲の静かさ、落ち着きのなさの回数、実施時間をまとめた 0〜100 の目安です。Apple Watch で計測した場合は、心拍の落ち着き具合（あなた自身の過去7日間の日中の心拍との比較を含む）も加わります。医学的な判定ではありません。アプリ内の「設定」→「スコアと各項目の説明」に詳しい説明があります。
@@ -41,10 +41,10 @@ iCloud バックアップなどから新しい iPhone を復元すると、履�
 アプリを削除すると、アプリ内のデータはすべて消えます。ヘルスケアに保存した「マインドフルネス」の記録は、ヘルスケアアプリから削除できます。
 
 **iPad で使えますか？**
-ZenFlow は iPhone と Apple Watch 向けのアプリです。
+Citanoa は iPhone と Apple Watch 向けのアプリです。
 
 ### ご利用にあたって
-ZenFlow はセルフケアのためのウェルネスアプリで、医療機器ではありません。体調に不安があるときは、医師などの専門家に相談してください。
+Citanoa はセルフケアのためのウェルネスアプリで、医療機器ではありません。体調に不安があるときは、医師などの専門家に相談してください。
 
 ### 参考文献
 1. Goyal M, et al. [Meditation programs for psychological stress and well-being: a systematic review and meta-analysis.](https://pubmed.ncbi.nlm.nih.gov/24395196/) JAMA Intern Med. 2014;174(3):357–368.
@@ -63,7 +63,7 @@ ZenFlow はセルフケアのためのウェルネスアプリで、医療機器
 ### Contact
 For bug reports or feature requests, please use the [contact form](https://forms.gle/ZunucK2ZJtHLiYFx7). Replies may take a few days. Bug reports are easier to act on if they include:
 - Your iPhone and Apple Watch models, and your iOS and watchOS versions
-- Your ZenFlow version
+- Your Citanoa version
 - What you did and what happened
 
 Please don't send heart-rate or other health data.
@@ -71,7 +71,7 @@ Please don't send heart-rate or other health data.
 ### FAQ
 
 **My heart rate isn't showing**
-Check that heart-rate reading is allowed in Settings → Health → Data Access & Devices → ZenFlow, and that your Apple Watch is snug on your wrist. Heart rate is used when you run a session on Apple Watch.
+Check that heart-rate reading is allowed in Settings → Health → Data Access & Devices → Citanoa, and that your Apple Watch is snug on your wrist. Heart rate is used when you run a session on Apple Watch.
 
 **What does the score mean?**
 It is a 0–100 guide that combines body stillness, how quiet your surroundings were, restless moments and session length. Sessions measured with Apple Watch also include how settled your heart rate was, including a comparison with your own daytime heart rate over the past 7 days. It is not a medical assessment. See Settings → How scores work in the app for details.
@@ -91,11 +91,11 @@ If you restore your new iPhone from an iCloud (or computer) backup, your history
 **Deleting your data**
 Deleting the app removes all of its data. Mindful Minutes saved to Apple Health can be deleted in the Health app.
 
-**Does ZenFlow work on iPad?**
-ZenFlow is made for iPhone and Apple Watch.
+**Does Citanoa work on iPad?**
+Citanoa is made for iPhone and Apple Watch.
 
-### Before you use ZenFlow
-ZenFlow is a wellness app for self-care, not a medical device. If you have concerns about your health, please talk to a doctor or another qualified professional.
+### Before you use Citanoa
+Citanoa is a wellness app for self-care, not a medical device. If you have concerns about your health, please talk to a doctor or another qualified professional.
 
 ### References
 1. Goyal M, et al. [Meditation programs for psychological stress and well-being: a systematic review and meta-analysis.](https://pubmed.ncbi.nlm.nih.gov/24395196/) JAMA Intern Med. 2014;174(3):357–368.

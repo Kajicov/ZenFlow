@@ -1,18 +1,18 @@
 ---
-title: ZenFlow Privacy Policy / プライバシーポリシー
+title: Citanoa Privacy Policy / プライバシーポリシー
 ---
 
 
-# ZenFlow プライバシーポリシー / Privacy Policy
+# Citanoa プライバシーポリシー / Privacy Policy
 
-最終更新日 / Last updated: 2026-12-19
+最終更新日 / Last updated: 2026-12-26
 
 [English below](#english)
 
 ## 日本語
 
 ### 要点
-- ZenFlow は、計測したデータを開発者のサーバーに送信しません。開発者はアプリ内のデータを受け取らず、保有もしていません。
+- Citanoa は、計測したデータを開発者のサーバーに送信しません。開発者はアプリ内のデータを受け取らず、保有もしていません。
 - アカウント登録、広告、アクセス解析、トラッキング、外部 SDK はありません。
 - データは、あなたの iPhone と Apple Watch の中、そして Apple のヘルスケアにだけ保存されます。
 
@@ -44,11 +44,11 @@ title: ZenFlow Privacy Policy / プライバシーポリシー
 
 ### 保存期間と削除
 - アプリ内のデータは、アプリを削除するまで端末に残ります。セッション記録が 1500 件を超えると、古いものから自動的に削除されます。
-- アプリを削除すると、アプリ内のデータはすべて消えます。ヘルスケアに保存されたデータは「ヘルスケア」アプリで管理でき、ZenFlow を削除しても消えません。
+- アプリを削除すると、アプリ内のデータはすべて消えます。ヘルスケアに保存されたデータは「ヘルスケア」アプリで管理でき、Citanoa を削除しても消えません。
 - ヘルスケア、マイク、モーションへのアクセスは、iPhone や Apple Watch の「設定」からいつでも取り消せます。
 
 ### 医療に関する注意
-ZenFlow はセルフケアのためのウェルネスアプリで、医療機器ではありません。スコアや心拍などの表示は、センサーの値から計算した目安です。病気の診断、治療、予防を目的としたものではありません。
+Citanoa はセルフケアのためのウェルネスアプリで、医療機器ではありません。スコアや心拍などの表示は、センサーの値から計算した目安です。病気の診断、治療、予防を目的としたものではありません。
 
 ### あなたの権利（EU/EEA・英国にお住まいの方を含む）
 - アプリが端末内で扱うデータについて、開発者が保有しているものはありません。そのため、開発者側で開示、訂正、削除できるものはありません。端末内のデータは、上記の方法であなた自身がいつでも削除できます。
@@ -56,7 +56,7 @@ ZenFlow はセルフケアのためのウェルネスアプリで、医療機器
 - お住まいの国のデータ保護機関に苦情を申し立てる権利があります。
 
 ### 子どもについて
-ZenFlow は13歳未満の子どもを対象としていません（お住まいの国でそれより高い年齢が定められている場合は、その年齢）。子どもから意図的に個人データを集めることはありません。
+Citanoa は13歳未満の子どもを対象としていません（お住まいの国でそれより高い年齢が定められている場合は、その年齢）。子どもから意図的に個人データを集めることはありません。
 
 ### 変更
 このポリシーを変更した場合は、このページを更新し、上の日付を改めます。
@@ -70,7 +70,7 @@ Robust Yoga（個人開発者が運営）
 ## English
 
 ### Summary
-- ZenFlow does not send your measurements to the developer's servers. The developer does not receive or hold any of the data inside the app.
+- Citanoa does not send your measurements to the developer's servers. The developer does not receive or hold any of the data inside the app.
 - There is no account, advertising, analytics, tracking or third-party SDK.
 - Your data is stored only on your iPhone and Apple Watch, and in Apple Health.
 
@@ -85,8 +85,8 @@ Robust Yoga（個人開発者が運営）
 | Settings (language, reminder times, weekly goal, etc.) | App behaviour | On your device |
 
 ### Writing to Apple Health
-- Only if you turn on "Save Mindful Minutes" in Settings, ZenFlow saves your meditation time to Apple Health as Mindful Minutes.
-- On Apple Watch, ZenFlow starts a Mind & Body workout session to measure your heart rate. The workout is discarded and not saved to Apple Health.
+- Only if you turn on "Save Mindful Minutes" in Settings, Citanoa saves your meditation time to Apple Health as Mindful Minutes.
+- On Apple Watch, Citanoa starts a Mind & Body workout session to measure your heart rate. The workout is discarded and not saved to Apple Health.
 
 Data from Apple Health is never used for advertising or marketing, never sold and never shared with third parties.
 
@@ -102,11 +102,11 @@ Through standard iOS behaviour, data in the app may be included in iCloud or com
 
 ### Retention and deletion
 - Data in the app stays on your device until you delete the app. When there are more than 1,500 session records, the oldest are removed automatically.
-- Deleting the app removes all of its data. Data saved to Apple Health is managed in the Health app and is not removed when you delete ZenFlow.
+- Deleting the app removes all of its data. Data saved to Apple Health is managed in the Health app and is not removed when you delete Citanoa.
 - You can revoke Health, microphone and motion access at any time in the Settings app on your iPhone or Apple Watch.
 
 ### Medical notice
-ZenFlow is a wellness app for self-care, not a medical device. Scores and heart-rate displays are estimates calculated from sensor data. They are not intended to diagnose, treat or prevent any disease or condition.
+Citanoa is a wellness app for self-care, not a medical device. Scores and heart-rate displays are estimates calculated from sensor data. They are not intended to diagnose, treat or prevent any disease or condition.
 
 ### Your rights (including users in the EU/EEA and UK)
 - The developer holds none of the data the app processes on your devices, so there is nothing on the developer's side to access, correct or delete. You can delete on-device data yourself at any time as described above.
@@ -114,7 +114,7 @@ ZenFlow is a wellness app for self-care, not a medical device. Scores and heart-
 - You have the right to lodge a complaint with your local data protection authority.
 
 ### Children
-ZenFlow is not directed at children under 13 (or a higher age where your country requires it) and does not knowingly collect personal data from children.
+Citanoa is not directed at children under 13 (or a higher age where your country requires it) and does not knowingly collect personal data from children.
 
 ### Changes
 If this policy changes, this page will be updated and the date at the top will be revised.
